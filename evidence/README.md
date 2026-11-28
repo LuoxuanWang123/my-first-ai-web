@@ -7,6 +7,7 @@
 
 | 文件 | 内容 |
 | --- | --- |
+| [`00-agent-workspace.png`](./00-agent-workspace.png) | DeepSeek Harness 智能体工作区界面：会话记录、已编辑文件列表与页面预览（开发期间截图，不含账号信息或密钥） |
 | [`01-initial-desktop.png`](./01-initial-desktop.png) | 1440 × 1000 初始状态：No. 01、两个操作按钮、6 个进度点 |
 | [`02-track-three-desktop.png`](./02-track-three-desktop.png) | 正常切换后的第 3 首：曲目信息、标签、唱片标号和主题色同步变化 |
 | [`03-reset-desktop.png`](./03-reset-desktop.png) | 从第 3 首点击「回到第一首」之后的复位状态 |

@@ -48,6 +48,7 @@ python3 -m http.server 8000
 ├── .github/
 │   └── workflows/pages.yml    # GitHub Pages 自动部署工作流
 ├── evidence/
+│   ├── 00-agent-workspace.png
 │   ├── 01-initial-desktop.png
 │   ├── 02-track-three-desktop.png
 │   ├── 03-reset-desktop.png
