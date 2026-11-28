@@ -1,0 +1,400 @@
+{
+  "recordedAt": "2026-11-28",
+  "environment": "macOS, Google Chrome 157.0.8103.80, headless; file://",
+  "tests": {
+    "normalUse": {
+      "expected": "连续点击 6 次，按顺序切换到第 6 首并回到第 1 首，每次只有一个进度点高亮。",
+      "initial": {
+        "number": "No. 01",
+        "title": "Here Comes the Sun",
+        "genre": "Folk Rock",
+        "mood": "清晨",
+        "tone": "sun",
+        "activeDots": 1,
+        "activeDotIndex": 0,
+        "nextBusy": null,
+        "resetBusy": null,
+        "announcement": "第 1 首，共 6 首：Here Comes the Sun：The Beatles：清晨的第一束光，适合配一首不用着急的歌。前奏响起时，今天可以慢慢开始。",
+        "focused": "",
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "states": [
+        {
+          "number": "No. 02",
+          "title": "Dreams",
+          "genre": "Soft Rock",
+          "mood": "公路",
+          "tone": "sky",
+          "activeDots": 1,
+          "activeDotIndex": 1,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 2 首，共 6 首：Dreams：Fleetwood Mac：适合漫无目的地走路。鼓点稳稳的，像有人陪你走一段不急的路。",
+          "focused": "",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        {
+          "number": "No. 03",
+          "title": "夏日漱石",
+          "genre": "Indie Rock",
+          "mood": "傍晚",
+          "tone": "citrus",
+          "activeDots": 1,
+          "activeDotIndex": 2,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 3 首，共 6 首：夏日漱石：橘子海：捕捉夏天结束前的最后一阵风。骑车穿过树影时，把它调到刚好听见的音量。",
+          "focused": "",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        {
+          "number": "No. 04",
+          "title": "Just Like Heaven",
+          "genre": "New Wave",
+          "mood": "心动",
+          "tone": "coral",
+          "activeDots": 1,
+          "activeDotIndex": 3,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 4 首，共 6 首：Just Like Heaven：The Cure：前奏一响，心情就会自己轻起来。适合去见一个想见的人。",
+          "focused": "",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        {
+          "number": "No. 05",
+          "title": "Merry Christmas Mr. Lawrence",
+          "genre": "Instrumental",
+          "mood": "夜晚",
+          "tone": "moon",
+          "activeDots": 1,
+          "activeDotIndex": 4,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 5 首，共 6 首：Merry Christmas Mr. Lawrence：坂本龍一：把灯调暗，留一盏就够。让钢琴替你收好一天的疲惫。",
+          "focused": "",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        {
+          "number": "No. 06",
+          "title": "La Vie en rose",
+          "genre": "Chanson",
+          "mood": "柔光",
+          "tone": "rose",
+          "activeDots": 1,
+          "activeDotIndex": 5,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 6 首，共 6 首：La Vie en rose：Édith Piaf：给普通的一天加一层老电影滤镜。适合边做晚饭边轻轻晃。",
+          "focused": "",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        {
+          "number": "No. 01",
+          "title": "Here Comes the Sun",
+          "genre": "Folk Rock",
+          "mood": "清晨",
+          "tone": "sun",
+          "activeDots": 1,
+          "activeDotIndex": 0,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 1 首，共 6 首：Here Comes the Sun：The Beatles：清晨的第一束光，适合配一首不用着急的歌。前奏响起时，今天可以慢慢开始。",
+          "focused": "",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        }
+      ],
+      "errors": []
+    },
+    "resetFeature": {
+      "expected": "切到第 3 首后点击“回到第一首”，回到 No. 01 且主题色和信息复位。",
+      "trackThree": {
+        "number": "No. 03",
+        "title": "夏日漱石",
+        "genre": "Indie Rock",
+        "mood": "傍晚",
+        "tone": "citrus",
+        "activeDots": 1,
+        "activeDotIndex": 2,
+        "nextBusy": null,
+        "resetBusy": null,
+        "announcement": "第 3 首，共 6 首：夏日漱石：橘子海：捕捉夏天结束前的最后一阵风。骑车穿过树影时，把它调到刚好听见的音量。",
+        "focused": "",
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "afterReset": {
+        "state": {
+          "number": "No. 01",
+          "title": "Here Comes the Sun",
+          "genre": "Folk Rock",
+          "mood": "清晨",
+          "tone": "sun",
+          "activeDots": 1,
+          "activeDotIndex": 0,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 1 首，共 6 首：Here Comes the Sun：The Beatles：清晨的第一束光，适合配一首不用着急的歌。前奏响起时，今天可以慢慢开始。",
+          "focused": "reset-btn",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        "resetVisible": true,
+        "resetLabel": "回到第一首"
+      }
+    },
+    "resetAtFirst": {
+      "expected": "已经在第 1 首时点击复位，页面保持 No. 01，并给出可访问提示。",
+      "observed": {
+        "state": {
+          "number": "No. 01",
+          "title": "Here Comes the Sun",
+          "genre": "Folk Rock",
+          "mood": "清晨",
+          "tone": "sun",
+          "activeDots": 1,
+          "activeDotIndex": 0,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "已经在第一首推荐，无需切换。",
+          "focused": "reset-btn",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        "announcement": "已经在第一首推荐，无需切换。"
+      }
+    },
+    "rapidClicks": {
+      "expected": "快速连点只触发一次切换，不跳过多首，不出现脚本错误。",
+      "observed": {
+        "before": {
+          "number": "No. 01",
+          "title": "Here Comes the Sun",
+          "genre": "Folk Rock",
+          "mood": "清晨",
+          "tone": "sun",
+          "activeDots": 1,
+          "activeDotIndex": 0,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "已经在第一首推荐，无需切换。",
+          "focused": "reset-btn",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        "during": {
+          "nextBusy": "true",
+          "resetBusy": "true"
+        },
+        "after": {
+          "number": "No. 02",
+          "title": "Dreams",
+          "genre": "Soft Rock",
+          "mood": "公路",
+          "tone": "sky",
+          "activeDots": 1,
+          "activeDotIndex": 1,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 2 首，共 6 首：Dreams：Fleetwood Mac：适合漫无目的地走路。鼓点稳稳的，像有人陪你走一段不急的路。",
+          "focused": "reset-btn",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        "errors": []
+      }
+    },
+    "lastTrackWrap": {
+      "expected": "在第 6 首点击“换一首”回到第 1 首，不会越界。",
+      "observed": {
+        "states": [
+          {
+            "number": "No. 03",
+            "title": "夏日漱石",
+            "genre": "Indie Rock",
+            "mood": "傍晚",
+            "tone": "citrus",
+            "activeDots": 1,
+            "activeDotIndex": 2,
+            "nextBusy": null,
+            "resetBusy": null,
+            "announcement": "第 3 首，共 6 首：夏日漱石：橘子海：捕捉夏天结束前的最后一阵风。骑车穿过树影时，把它调到刚好听见的音量。",
+            "focused": "reset-btn",
+            "viewportWidth": 1440,
+            "scrollWidth": 1440,
+            "horizontalOverflow": false
+          },
+          {
+            "number": "No. 04",
+            "title": "Just Like Heaven",
+            "genre": "New Wave",
+            "mood": "心动",
+            "tone": "coral",
+            "activeDots": 1,
+            "activeDotIndex": 3,
+            "nextBusy": null,
+            "resetBusy": null,
+            "announcement": "第 4 首，共 6 首：Just Like Heaven：The Cure：前奏一响，心情就会自己轻起来。适合去见一个想见的人。",
+            "focused": "reset-btn",
+            "viewportWidth": 1440,
+            "scrollWidth": 1440,
+            "horizontalOverflow": false
+          },
+          {
+            "number": "No. 05",
+            "title": "Merry Christmas Mr. Lawrence",
+            "genre": "Instrumental",
+            "mood": "夜晚",
+            "tone": "moon",
+            "activeDots": 1,
+            "activeDotIndex": 4,
+            "nextBusy": null,
+            "resetBusy": null,
+            "announcement": "第 5 首，共 6 首：Merry Christmas Mr. Lawrence：坂本龍一：把灯调暗，留一盏就够。让钢琴替你收好一天的疲惫。",
+            "focused": "reset-btn",
+            "viewportWidth": 1440,
+            "scrollWidth": 1440,
+            "horizontalOverflow": false
+          },
+          {
+            "number": "No. 06",
+            "title": "La Vie en rose",
+            "genre": "Chanson",
+            "mood": "柔光",
+            "tone": "rose",
+            "activeDots": 1,
+            "activeDotIndex": 5,
+            "nextBusy": null,
+            "resetBusy": null,
+            "announcement": "第 6 首，共 6 首：La Vie en rose：Édith Piaf：给普通的一天加一层老电影滤镜。适合边做晚饭边轻轻晃。",
+            "focused": "reset-btn",
+            "viewportWidth": 1440,
+            "scrollWidth": 1440,
+            "horizontalOverflow": false
+          }
+        ],
+        "atLast": {
+          "number": "No. 06",
+          "title": "La Vie en rose",
+          "genre": "Chanson",
+          "mood": "柔光",
+          "tone": "rose",
+          "activeDots": 1,
+          "activeDotIndex": 5,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 6 首，共 6 首：La Vie en rose：Édith Piaf：给普通的一天加一层老电影滤镜。适合边做晚饭边轻轻晃。",
+          "focused": "reset-btn",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        },
+        "afterWrap": {
+          "number": "No. 01",
+          "title": "Here Comes the Sun",
+          "genre": "Folk Rock",
+          "mood": "清晨",
+          "tone": "sun",
+          "activeDots": 1,
+          "activeDotIndex": 0,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "第 1 首，共 6 首：Here Comes the Sun：The Beatles：清晨的第一束光，适合配一首不用着急的歌。前奏响起时，今天可以慢慢开始。",
+          "focused": "reset-btn",
+          "viewportWidth": 1440,
+          "scrollWidth": 1440,
+          "horizontalOverflow": false
+        }
+      }
+    },
+    "refresh": {
+      "expected": "刷新后回到第一首，按钮恢复可用，重置仍可操作。",
+      "beforeReload": {
+        "number": "No. 03",
+        "title": "夏日漱石",
+        "genre": "Indie Rock",
+        "mood": "傍晚",
+        "tone": "citrus",
+        "activeDots": 1,
+        "activeDotIndex": 2,
+        "nextBusy": null,
+        "resetBusy": null,
+        "announcement": "第 3 首，共 6 首：夏日漱石：橘子海：捕捉夏天结束前的最后一阵风。骑车穿过树影时，把它调到刚好听见的音量。",
+        "focused": "reset-btn",
+        "viewportWidth": 1440,
+        "scrollWidth": 1440,
+        "horizontalOverflow": false
+      },
+      "afterReload": {
+        "initial": {
+          "number": "No. 01",
+          "title": "Here Comes the Sun",
+          "tone": "sun",
+          "activeDots": 1,
+          "activeDotIndex": 0,
+          "nextBusy": null,
+          "resetBusy": null,
+          "announcement": "已经在第一首推荐，无需切换。",
+          "horizontalOverflow": false
+        },
+        "nextEnabled": true,
+        "resetEnabled": true
+      }
+    },
+    "runtimeErrors": [],
+    "narrowLayout": {
+      "expected": "500 px 窄屏下两个操作按钮均可见，无横向溢出。",
+      "observed": {
+        "viewportWidth": 500,
+        "scrollWidth": 500,
+        "horizontalOverflow": false,
+        "resetVisible": true,
+        "resetRect": {
+          "left": 31,
+          "right": 225.53125,
+          "width": 194.53125
+        },
+        "changeRect": {
+          "left": 235.53125,
+          "right": 469,
+          "width": 233.46875
+        },
+        "cardRect": {
+          "left": 12,
+          "right": 488,
+          "width": 476
+        },
+        "number": "No. 01",
+        "activeDots": 1
+      }
+    }
+  },
+  "summary": {
+    "normalLoop": true,
+    "resetWorks": true,
+    "rapidClicksGuarded": true,
+    "lastTrackWraps": true,
+    "refreshResets": true,
+    "narrowLayoutFits": true,
+    "runtimeErrors": []
+  }
+}

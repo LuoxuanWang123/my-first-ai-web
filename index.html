@@ -608,12 +608,76 @@
       height: 6px;
       border-radius: 999px;
       background: rgba(242, 237, 226, 0.18);
-      transition: width 260ms ease, background-color 260ms ease;
+      transition: width 180ms ease;
     }
 
     .progress__dot.is-active {
       width: 22px;
       background: var(--accent);
+    }
+
+    .action-group {
+      display: flex;
+      flex: none;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .reset-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 50px;
+      padding: 0 18px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: transparent;
+      color: var(--cream);
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+      cursor: pointer;
+      transition:
+        color 200ms ease,
+        border-color 200ms ease,
+        background-color 200ms ease,
+        transform 200ms ease;
+    }
+
+    .reset-button:hover {
+      border-color: var(--accent);
+      background: rgba(255, 255, 255, 0.035);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .reset-button:active {
+      transform: translateY(0);
+    }
+
+    .reset-button:focus-visible {
+      outline: 3px solid var(--cream);
+      outline-offset: 4px;
+    }
+
+    .reset-button[aria-busy="true"] {
+      cursor: wait;
+      opacity: 0.55;
+      transform: none;
+    }
+
+    .reset-button svg {
+      display: block;
+      width: 13px;
+      height: 13px;
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 1.6;
     }
 
     .button {
@@ -662,29 +726,6 @@
       transform: none;
     }
 
-    .actions-group {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .button--ghost {
-      background: transparent;
-      color: var(--cream);
-      border: 1px solid var(--line);
-      box-shadow: none;
-    }
-
-    .button--ghost .button__icon {
-      background: var(--cream);
-      color: #16181c;
-    }
-
-    .button--ghost:hover {
-      background: var(--cream);
-      color: #16181c;
-    }
-
     .button__icon {
       display: grid;
       width: 30px;
@@ -697,7 +738,7 @@
     }
 
     .button:hover .button__icon {
-      transform: rotate(180deg);
+      transform: translateX(2px);
     }
 
     .button[aria-busy="true"] .button__icon {
@@ -924,16 +965,22 @@
         padding-top: 20px;
       }
 
+      .action-group {
+        display: grid;
+        width: 100%;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+      }
+
+      .reset-button {
+        min-width: 0;
+        padding: 0 12px;
+        font-size: 12px;
+      }
+
       .button {
         width: 100%;
         justify-content: space-between;
-        padding-left: 20px;
-      }
-
-      .actions-group {
-        width: 100%;
-        flex-direction: column;
-        gap: 12px;
+        padding-left: 18px;
       }
 
       .progress {
@@ -1051,27 +1098,24 @@
 
           <div class="track-actions">
             <div class="progress" id="progress" aria-hidden="true"></div>
-            <div class="actions-group">
-              <button class="button button--ghost" id="reset-btn" type="button" aria-label="回到第一首推荐曲目">
-                <span class="button__label">回到第一首</span>
+            <div class="action-group">
+              <button class="reset-button" id="reset-btn" type="button" aria-label="回到第一首推荐">
+                <svg viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M4 3.5v9"/>
+                  <path d="M12.5 3.5 5.5 8l7 4.5Z"/>
+                </svg>
+                <span>回到第一首</span>
+              </button>
+              <button class="button" id="change-btn" type="button" aria-label="下一首音乐推荐">
+                <span class="button__label">下一首</span>
                 <span class="button__icon" aria-hidden="true">
                   <svg viewBox="0 0 16 16">
-                    <path d="M2.5 8a5.5 5.5 0 1 1 1.6 3.9"/>
-                    <path d="M2.5 11.5V8h3.5"/>
+                    <path d="M3 3.5v9"/>
+                    <path d="m9.5 3.5-5 4.5 5 4.5Z"/>
+                    <path d="M12.5 3.5v9"/>
                   </svg>
                 </span>
               </button>
-              <button class="button" id="change-btn" type="button" aria-label="换下一首音乐推荐">
-              <span class="button__label">换一首</span>
-              <span class="button__icon" aria-hidden="true">
-                <svg viewBox="0 0 16 16">
-                  <path d="M2.5 4.5h2c3.3 0 4.3 7 7.5 7h1.5"/>
-                  <path d="m11 9.5 2.5 2-2.5 2"/>
-                  <path d="M2.5 11.5h2c1.1 0 2-.6 2.8-1.6"/>
-                  <path d="M2.5 4.5h2c1.1 0 2 .6 2.8 1.6"/>
-                </svg>
-              </span>
-            </button>
             </div>
           </div>
         </section>
@@ -1221,33 +1265,44 @@
         ].join("：");
       };
 
-      const showNextTrack = () => {
+      const switchTrack = (nextIndex) => {
         if (switching) return;
 
         switching = true;
         button.setAttribute("aria-busy", "true");
+        resetButton.setAttribute("aria-busy", "true");
         player.classList.add("is-changing");
 
         window.setTimeout(() => {
-          current = (current + 1) % tracks.length;
+          current = nextIndex;
           renderTrack(current);
           player.classList.remove("is-changing");
           button.removeAttribute("aria-busy");
+          resetButton.removeAttribute("aria-busy");
           switching = false;
         }, switchDelay);
       };
 
-      const showFirstTrack = () => {
-        if (switching || current === 0) return;
-        current = 0;
-        renderTrack(current);
+      const showNextTrack = () => {
+        switchTrack((current + 1) % tracks.length);
+      };
+
+      const resetToFirstTrack = () => {
+        if (switching) return;
+
+        if (current === 0) {
+          announcementEl.textContent = "已经在第一首推荐，无需切换。";
+          return;
+        }
+
+        switchTrack(0);
       };
 
       setDate();
       buildProgress();
       renderTrack(current);
       button.addEventListener("click", showNextTrack);
-      resetButton.addEventListener("click", showFirstTrack);
+      resetButton.addEventListener("click", resetToFirstTrack);
     })();
   </script>
 </body>
