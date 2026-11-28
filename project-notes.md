@@ -126,8 +126,8 @@ Git 仓库共有三个带注释标签的版本节点：
 ## 7. 发布状态
 
 - 本地页面可直接双击 `index.html` 打开，不需要安装。
-- GitHub Pages 工作流已写入 `.github/workflows/pages.yml`，但当前环境没有 GitHub CLI、SSH Key 或已保存的 GitHub 凭据，所以远端仓库和线上网址尚未创建。
-- 拿到 GitHub 授权并推送 `main` 后，需要在仓库 **Settings → Pages** 把 Source 设为 **GitHub Actions**，再补充 README 中的线上体验链接。
+- 线上地址（GitHub Pages，由仓库内 `.github/workflows/pages.yml` 自动部署）：<https://luoxuanwang123.github.io/my-first-ai-web/>
+- 仓库为公开仓库；免费套餐下私有仓库不支持 GitHub Pages，因此按作业允许的方式将仓库设为公开后部署。
 
 ## 8. AI 与人工分工
 

@@ -9,7 +9,7 @@
 ## 在线体验
 
 - 本地打开：双击 `index.html`，无需安装或构建。
-- GitHub Pages：**待发布**。当前环境没有可用的 GitHub 授权，尚未创建远端仓库；仓库内的 Pages 工作流已准备好，推送后按下方步骤启用即可。
+- GitHub Pages：<https://luoxuanwang123.github.io/my-first-ai-web/>
 
 ## 它解决什么
 
@@ -85,21 +85,13 @@ python3 -m http.server 8000
 | `v1.1` | 增加「回到第一首」，修复进度点状态辨识问题 |
 | `v1.2` | 完成三项检查、证据截图、项目笔记、环境记录和 Pages 工作流 |
 
-## 发布到 GitHub Pages
+## 发布方式
 
-仓库已包含 `.github/workflows/pages.yml`。完成 GitHub 授权并推送后：
+仓库包含 `.github/workflows/pages.yml`，推送到 `main` 后由 GitHub Actions 自动部署：
 
-1. 把 `main` 分支推送到 GitHub。
-2. 打开仓库的 **Settings → Pages**。
-3. 将 **Source** 设为 **GitHub Actions**。
-4. 等待 `Deploy to GitHub Pages` 工作流完成，把生成的网址补充到这里。
-
-```bash
-git remote add origin https://github.com/<你的用户名>/the-listening-room.git
-git push -u origin main
-```
-
-如果使用私有仓库，请确认当前 GitHub 计划支持 Pages，或把仓库设为公开。
+- 仓库可见性：公开（免费套餐下私有仓库不支持 GitHub Pages，因此按作业允许的方式设为公开）
+- Pages Source：GitHub Actions
+- 线上地址：<https://luoxuanwang123.github.io/my-first-ai-web/>
 
 ## AI 与人工验证
 
