@@ -4,7 +4,8 @@
 
 - 仓库：https://github.com/LuoxuanWang123/my-first-ai-web
 - PR #1：https://github.com/LuoxuanWang123/my-first-ai-web/pull/1
-- 可见性：Private（提交作业前需为老师开通访问权限）
+- 可见性：公开（免费套餐下私有仓库不支持 GitHub Pages，发布前按作业允许的方式改为公开）
+- 线上地址：<https://luoxuanwang123.github.io/my-first-ai-web/>
 
 ## 提交记录
 
